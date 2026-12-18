@@ -1,0 +1,110 @@
+== r_smoke (33s) hardfail_lines=0
+errors [ 'Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED' ]
+== r_smoke2 (7s) hardfail_lines=0
+B text: Plan the weekend trip | ⓘ Instructions | Complete the trip plan together. | Ask Ali for the empty fields. | Destination | ✓ | Correct answer! | Day of departure | Friday | ✓ | Flight time | ✓ | Correct answer! | Hotel name | Blue Anchor | ✓ | All correct! 🎉 | Well done!
+errors []
+== r_t3 (1s) hardfail_lines=0
+ "neg": "N none",
+ "sc": "{\"ok\":true,\"method\":\"alternative\",\"det\":[true]}"
+}
+errors []
+== r_t4 (1s) hardfail_lines=0
+A5 Class Contest | Role-play in progress | ⓘ Instructions | Talk with Hamid. | Order your food and agree on the bill. | Step 1 of 3 | Greet each other and order food and a drink. | Next step → | 5:00 | My private information | Useful expressions | Finish ✓
+leak A sees waiter secret? false  B sees nut allergy? false
+teacher Preview. Two practice students are already in. Nothing here is saved to results. | At the café | Exchange & Interview · Role-play · Pair work · Live | Join code 442540 | Activity | 1/2 complete. Progress is what learners report. Class Contest cannot hear the conversation. | End session | Participants | Learner	Group / role	Progress	Status | Ali	Group 1 · Waiter	Finished	Complete | Hamid	Group 1 · 
+errors []
+== t5 (8s) hardfail_lines=0
+sheet closed 0 timer kept true qi 0
+qinst: Choose the correct answer.
+comp: Live progress (Speed) | You: not yet | 1 | … | 0 of 2 answered
+errors []
+== t6 (4s) hardfail_lines=0
+fsw stage model | teacher demo: Example (Teacher) 1/1 | Watch the example. | Example | Find Someone Who | Example | Find classmates who match each statement. | 2 missions | Start → | same on mirror: true
+  after click mirror: Example (Teacher) 1/1 | Watch the example. | Example | Mission 1 of 2 | Find someone who… | 0/2 done | has a pet | Ask: “Do you have a pet?” | Who mat
+  real groups/subs untouched: true
+errors []
+== t7 (33s) hardfail_lines=0
+PASS  11. teacher saves board
+PASS      Results lists saved board
+PASS      reopened with same items/links
+errors []
+== t9 (2s) hardfail_lines=0
+PASS  touch tap selects (toolbar appears)
+PASS  touch drag from handle connects ideas
+PASS  touch drag-reorder on handle (A,B,Football,C)
+errors []
+== t10 (1s) hardfail_lines=0
+PASS unsupported mode falls back
+PASS cards + partner card
+PASS bg card renders
+errors []
+== t13 (92s) hardfail_lines=0
+PASS paused overlay
+PASS report shown with SIMULATED
+PASS results shows sim section separate
+errors []
+== t14 (2s) hardfail_lines=0
+PASS image attached
+before:true between:true end:true bg:true after:true
+PASS reset to auto
+errors []
+== t15 (2s) hardfail_lines=1
+PASS M1 architecture page shows audit, matrix, dependency rules
+PASS M2 library shows deck section and arch link
+FAILS 0
+errors []
+== t16 (2s) hardfail_lines=1
+PASS U12 results page loads with report
+PASS U13 deck editor adds a card
+PASS U14 deck saved and listed
+FAILS 0 errors []
+== t17 (1s) hardfail_lines=1
+PASS S8 card is compact (<=190px)
+PASS S9 header pill labelled Total
+PASS S10 navigation still works
+FAILS 0 errors []
+== t18 (9s) hardfail_lines=1
+PASS MOB sbuild no horizontal overflow at 320px
+PASS MOB sortit no horizontal overflow at 320px
+PASS MOB memory no horizontal overflow at 320px
+FAILS 0 errors []
+== t19 (3s) hardfail_lines=1
+PASS SBE2 teacher can edit the chunks (and it still validates)
+PASS SBE3 reset chunks returns to one per word
+PASS SIE1 sort-it editor builds categories and items
+FAILS 0 errors []
+== t20 (1s) hardfail_lines=1
+FAILS 0
+40 passed errors []
+== t21 (2s) hardfail_lines=0
+PASS L1 old Interview migrates additively and is valid
+PASS L2 pair preview still makes a pair
+errors 0 []
+ALL PASS
+== t22 (1s) hardfail_lines=0
+checks 61 fails 0 pageerrors 0 []
+== t23 (1s) hardfail_lines=2
+PASS UI5 previous question on phones
+FAIL UI6 ended with report :: "Preview. Two practice students are already in. Nothing here is saved to results. | UI run | Exchange & Interview · Interview · Class activity · Finished | Join code 891883 | Session finished | This was a preview, so nothing was saved. | Learner\tStatus\tProgress | Ali\tParticipated\t1 response · 1 pts |"
+pageerrors 0 []
+FAILS 1
+== t24 (1s) hardfail_lines=1
+PASS C47 end session opens summary and keeps results
+PASS C48 summary counts
+PASS C49 library intact
+FAILS 0 pageerrors 0 []
+== t25 (1s) hardfail_lines=1
+PASS B14 board state survives tab switch
+PASS B15 board stays in centre while learner feedback shows in sidebar
+PASS B16 learner preview shows the interactive board
+FAILS 0 pageerrors 0 []
+== t12 (5s) hardfail_lines=1
+FAILS 0
+passed 242
+errors []
+== t8 (8s) hardfail_lines=0
+PASS  teacher converts cloud -> mind map; items kept and connected
+PASS  clear asks for confirmation
+PASS  clear after confirm (central topic stays)
+errors []
+ALLDONE
